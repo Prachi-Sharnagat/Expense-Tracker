@@ -23,15 +23,14 @@ Each expense entry (Date, Category, and Amount) is automatically saved into a lo
    ```bash
       git clone https://github.com/Prachi-Sharnagat/Expense-Tracker
    
-2. cd cd Expense-Tracker
-3. pip install tk
-4. python expenses.py
+2. pip install tk 
+3. python expenses.py
 
 
 ## ⚙️ **Tech Stack**
-1.Python 3.x
-2.Tkinter GUI Toolkit
-3.File Handling (Text Storage)
+1. Python 3.x
+2. Tkinter GUI Toolkit
+3. File Handling (Text Storage)
 
 
 ## 👩‍💻 **Contributors**
