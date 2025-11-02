@@ -4,7 +4,6 @@ A simple and lightweight desktop application built using **Python** and **Tkinte
 Each expense entry (Date, Category, and Amount) is automatically saved into a local text file (`expenses.txt`).
 
 
-🌐 **Live Demo:** [dijkstra-solver.netlify.app](https://dijkstra-solver.netlify.app)
 ---
 
 ## 🧩 Features
